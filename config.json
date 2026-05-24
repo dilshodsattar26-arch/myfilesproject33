@@ -1,0 +1,8 @@
+{
+    "name": "apputils-service",
+    "version": "1.0.33",
+    "private": false,
+    "environment": "production",
+    "build_id": 507,
+    "allow_public_access": true
+}
